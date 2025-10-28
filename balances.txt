@@ -1,0 +1,4 @@
+orkun,9350.0
+ahmet,1000.0
+yaren,1000.0
+Orkun Polat,1000.0

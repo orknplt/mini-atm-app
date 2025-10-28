@@ -1,0 +1,4 @@
+[28-10-2025 21:05:52] Bakiye görüntüleme | Yeni bakiye: 10350.0
+[28-10-2025 21:06:01] Para yatır: 0.0 TL | Yeni bakiye: 10350.0
+[28-10-2025 21:06:10] Para çek: 5000.0 TL | Yeni bakiye: 5350.0
+[28-10-2025 21:06:26] Para yatır: 4000.0 TL | Yeni bakiye: 9350.0
